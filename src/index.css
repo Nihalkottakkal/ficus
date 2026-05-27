@@ -36,7 +36,30 @@ body {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #d4af37 0%, #f0d060 50%, #b8860b 100%);
+  background: linear-gradient(
+    135deg,
+    #63d7e6 0%,
+    #4a8dff 25%,
+    #8be63f 50%,
+    #f4c542 75%,
+    #fd3e3e 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h1,
+h2,
+h3 {
+  background: linear-gradient(
+    135deg,
+    #63d7e6 0%,
+    #4a8dff 25%,
+    #8be63f 50%,
+    #f4c542 75%,
+    #fd3e3e 100%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
